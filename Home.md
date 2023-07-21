@@ -12,7 +12,7 @@ un service web pour la persistence des données: *l'API web Gallium+*.
 
 ## Pour consommer le service
 
-* [Documentation de l'API des produits](Documentation-de-l'API-—-Produits)
+* [Documentation de l'API (gestion des stocks)](Documentation-de-l'API-—-Stocks)
 
 ## Pour les développeurs du service
 
