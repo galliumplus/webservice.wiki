@@ -16,4 +16,4 @@ un service web pour la persistence des données: *l'API web Gallium+*.
 
 ## Pour les développeurs du service
 
-* ...
+* [Structure du projet](/Structure-du-projet)
