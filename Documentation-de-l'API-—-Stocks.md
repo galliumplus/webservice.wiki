@@ -1,4 +1,52 @@
-*Toutes les requêtes suivantes nécéssitent d'être connecté.*
+## Ressources
+
+### Produit
+
+Un produit est un des différents produits vendus par l'ETIQ (boissons, snacks,
+produits dérivés...).
+
+Format simple :
+```ts
+type Product = {
+  "id": int,
+  "name": string,
+  "stock": int,
+  "nonMemberPrice": decimal,
+  "memberPrice": decimal,
+  "availability": "AUTO" | "NEVER" | "ALWAYS",
+  "category": int,  
+}
+```
+
+Format détaillé :
+```ts
+type ProductDetails = {
+  "id": int,
+  "name": string,
+  "stock": int,
+  "nonMemberPrice": decimal,
+  "memberPrice": decimal,
+  "availability": "AUTO" | "NEVER" | "ALWAYS",
+  "available": boolean,
+  "category": Category,
+}
+```
+
+### Catégorie
+
+Une catégorie va regrouper certains produits entre eux. Un produit ne peut pas
+appartenir à plusieurs catégories en même temps.
+
+Format :
+```ts
+type Category = {
+  "id": int,
+  "name": string,
+}
+```
+
+|*NOTE : Toutes les requêtes suivantes nécéssitent d'être authentifié.*|
+|----------------------------------------------------------------------|
 
 ## Récupérer tous les produits
 
