@@ -123,7 +123,68 @@
 
 ## Modifier un produit
 
-***Requête***
+***Requête :***
+  `PUT /products/{id}`
+
+***Paramètres :***
++ `id` — l'identifiant du produit.
+
+***Corps :***
+  Un produit.
+<details>
+<summary>Exemple de requête</summary>
+
+```json
+{
+  "name": "Coca-Cola",
+  "stock": 20,
+  "nonMemberPrice": 1,
+  "memberPrice": 0.8,
+  "availability": "AUTO",
+  "category": 0
+}
+```
+</details>
+
+***Permissions nécessaires :***
+  `MANAGE_PRODUCTS`
+
+## Ajouter/modifier l'image d'un produit
+
+***Requête :***
+  `PUT /products/{id}/image`
+
+***Paramètres :***
++ `id` — l'identifiant du produit.
+
+***Corps :***
+  Une image, au format PNG, JPEG, WEBP ou BMP. Elle sera automatiquement
+  convertie au format PNG et redimensionnée en 400×400 pixels.
+
+***Permissions nécessaires :***
+  `MANAGE_PRODUCTS`
+
+## Supprimer un produit
+
+***Requête :***
+  `DELETE /products/{id}`
+
+***Paramètres :***
++ `id` — l'identifiant du produit.
+
+***Permissions nécessaires :***
+  `MANAGE_PRODUCTS`
+
+## Retirer l'image d'un produit
+
+***Requête :***
+  `DELETE /products/{id}/image`
+
+***Paramètres :***
++ `id` — l'identifiant du produit.
+
+***Permissions nécessaires :***
+  `MANAGE_PRODUCTS`
 
 ## Récupérer toutes les catégories
 
@@ -148,7 +209,7 @@
 ```
 </details>
 
-## Récupérer une catégorie particulière.
+## Récupérer une catégorie spécifique
 
 ***Requête :***
   `GET /categories/{id}`
@@ -172,14 +233,12 @@
 ```
 </details>
 
-## `POST /categories`
+## Ajouter une nouvelle catégorie
 
-Ajoute une nouvelle catégorie.
+***Requête :***
+  `POST /categories`
 
-***Permissions nécessaires :***
-  `MANAGE_CATEGORIES`
-
-***Corps de la requête :***
+***Corps :***
   Une catégorie.
 <details>
 <summary>Exemple de requête</summary>
@@ -190,6 +249,9 @@ Ajoute une nouvelle catégorie.
 }
 ```
 </details>
+
+***Permissions nécessaires :***
+  `MANAGE_CATEGORIES`
 
 ***Réponse :***
   La catégorie nouvellement créée.
@@ -204,3 +266,35 @@ Ajoute une nouvelle catégorie.
 ```
 </details>
 
+
+## Modifier une catégorie
+
+***Requête :***
+  `PUT /categories/{id}`
+
+***Paramètres :***
++ `id` — l'identifiant de la catégorie.
+
+***Corps :***
+  Une catégorie.
+<details>
+<summary>Exemple de requête</summary>
+
+```json
+{
+  "name": "Boissons",
+}
+```
+</details>
+
+***Permissions nécessaires :***
+  `MANAGE_CATEGORIES`
+
+
+## Supprimer une catégorie
+
+***Requête :***
+  `DELETE /categories/{id}`
+
+***Paramètres :***
++ `id` — l'identifiant de la catégorie.
