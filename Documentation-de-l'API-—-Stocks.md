@@ -45,10 +45,12 @@ type Category = {
 }
 ```
 
+## Requêtes
+
 |*NOTE : Toutes les requêtes suivantes nécéssitent d'être authentifié.*|
 |----------------------------------------------------------------------|
 
-## Récupérer tous les produits
+### Récupérer tous les produits
 
 ***Requête :***
  `GET /products`
@@ -77,7 +79,7 @@ type Category = {
 </details>
 
 
-## Récupérer un produit spécifique
+### Récupérer un produit spécifique
 
 ***Requête :***
   `GET /products/{id}`
@@ -111,7 +113,7 @@ type Category = {
 </details>
 
 
-## Récupérer l'image d'un produit
+### Récupérer l'image d'un produit
 
 ***Requête :***
   `GET /products/{id}/image`
@@ -126,7 +128,7 @@ type Category = {
   L'image du produit au format PNG, aux dimensions de 400×400 pixels.
 
 
-## Ajouter un nouveau produit
+### Ajouter un nouveau produit
 
 ***Requête :***
   `POST /products`
@@ -169,7 +171,7 @@ type Category = {
 ```
 </details>
 
-## Modifier un produit
+### Modifier un produit
 
 ***Requête :***
   `PUT /products/{id}`
@@ -197,7 +199,7 @@ type Category = {
 ***Permissions nécessaires :***
   `MANAGE_PRODUCTS`
 
-## Ajouter/modifier l'image d'un produit
+### Ajouter/modifier l'image d'un produit
 
 ***Requête :***
   `PUT /products/{id}/image`
@@ -212,7 +214,7 @@ type Category = {
 ***Permissions nécessaires :***
   `MANAGE_PRODUCTS`
 
-## Supprimer un produit
+### Supprimer un produit
 
 ***Requête :***
   `DELETE /products/{id}`
@@ -223,7 +225,7 @@ type Category = {
 ***Permissions nécessaires :***
   `MANAGE_PRODUCTS`
 
-## Retirer l'image d'un produit
+### Retirer l'image d'un produit
 
 ***Requête :***
   `DELETE /products/{id}/image`
@@ -234,7 +236,7 @@ type Category = {
 ***Permissions nécessaires :***
   `MANAGE_PRODUCTS`
 
-## Récupérer toutes les catégories
+### Récupérer toutes les catégories
 
 ***Requête :***
   `GET /categories`
@@ -257,7 +259,7 @@ type Category = {
 ```
 </details>
 
-## Récupérer une catégorie spécifique
+### Récupérer une catégorie spécifique
 
 ***Requête :***
   `GET /categories/{id}`
@@ -281,7 +283,7 @@ type Category = {
 ```
 </details>
 
-## Ajouter une nouvelle catégorie
+### Ajouter une nouvelle catégorie
 
 ***Requête :***
   `POST /categories`
@@ -315,7 +317,7 @@ type Category = {
 </details>
 
 
-## Modifier une catégorie
+### Modifier une catégorie
 
 ***Requête :***
   `PUT /categories/{id}`
@@ -339,7 +341,7 @@ type Category = {
   `MANAGE_CATEGORIES`
 
 
-## Supprimer une catégorie
+### Supprimer une catégorie
 
 ***Requête :***
   `DELETE /categories/{id}`
