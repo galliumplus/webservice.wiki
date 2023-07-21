@@ -1,8 +1,9 @@
 *Toutes les requêtes suivantes nécéssitent d'être connecté.*
 
-## `GET /products`
+## Récupérer tous les produits
 
-Récupère tous les produits.
+***Requête :***
+ `GET /products`
 
 ***Permissions nécessaires :***
   `SEE_PRODUCTS_AND_CATEGORIES`
@@ -25,12 +26,13 @@ Récupère tous les produits.
   }
 ]
 ```
-
 </details>
 
-## `GET /products/{id}`
 
-Récupère un produit spécifique.
+## Récupérer un produit spécifique
+
+***Requête :***
+  `GET /products/{id}`
 
 ***Paramètres :***
 + `id` — l'identifiant du produit
@@ -60,9 +62,11 @@ Récupère un produit spécifique.
 ```
 </details>
 
-## `GET /products/{id}/image`
 
-Récupère l'image d'un produit spécifique.
+## Récupérer l'image d'un produit
+
+***Requête :***
+  `GET /products/{id}/image`
 
 ***Paramètres :***
 + `id` — l'identifiant du produit
@@ -73,9 +77,58 @@ Récupère l'image d'un produit spécifique.
 ***Réponse :***
   L'image du produit au format PNG, aux dimensions de 400×400 pixels.
 
-## `GET /categories`
 
-Récupère toutes les catégories.
+## Ajouter un nouveau produit
+
+***Requête :***
+  `POST /products`
+
+***Corps :***
+  Un produit.
+<details>
+<summary>Exemple de requête</summary>
+
+```json
+{
+  "name": "Coca-Cola",
+  "stock": 40,
+  "nonMemberPrice": 1,
+  "memberPrice": 0.8,
+  "availability": "AUTO",
+  "category": 0
+}
+```
+</details>
+
+***Permissions nécessaires :***
+  `MANAGE_PRODUCTS`
+
+***Réponse :***
+  Le produit nouvellement créé.
+<details>
+<summary>Exemple de réponse</summary>
+
+```json
+{
+  "id": 2,
+  "name": "Coca-Cola",
+  "stock": 40,
+  "nonMemberPrice": 1,
+  "memberPrice": 0.8,
+  "availability": "AUTO",
+  "category": 0
+}
+```
+</details>
+
+## Modifier un produit
+
+***Requête***
+
+## Récupérer toutes les catégories
+
+***Requête :***
+  `GET /categories`
 
 ***Permissions nécessaires :***
   `SEE_PRODUCTS_AND_CATEGORIES`
@@ -95,9 +148,10 @@ Récupère toutes les catégories.
 ```
 </details>
 
-## `GET /categories/{id}`
+## Récupérer une catégorie particulière.
 
-Récupère une catégories particulière.
+***Requête :***
+  `GET /categories/{id}`
 
 ***Paramètres :***
 + `id` — l'identifiant de la catégorie.
@@ -114,48 +168,6 @@ Récupère une catégories particulière.
 {
   "id": 1,
   "name": "Snacks"
-}
-```
-</details>
-
-## `POST /products`
-
-Ajoute un nouveau produit.
-
-***Permissions nécessaires :***
-  `MANAGE_PRODUCTS`
-
-***Corps de la requête :***
-  Un produit.
-<details>
-<summary>Exemple de requête</summary>
-
-```json
-{
-  "name": "Coca-Cola",
-  "stock": 40,
-  "nonMemberPrice": 1,
-  "memberPrice": 0.8,
-  "availability": "AUTO",
-  "category": 0
-}
-```
-</details>
-
-***Réponse :***
-  Le produit nouvellement créé.
-<details>
-<summary>Exemple de réponse</summary>
-
-```json
-{
-  "id": 2,
-  "name": "Coca-Cola",
-  "stock": 40,
-  "nonMemberPrice": 1,
-  "memberPrice": 0.8,
-  "availability": "AUTO",
-  "category": 0
 }
 ```
 </details>
