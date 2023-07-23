@@ -92,29 +92,21 @@ Une session se termine dans trois conditions :
 
 ## Réponse à une demande de connexion
 
+Voici la réponse à une requête de connexion (`/login` ou `/connect`) :
+
 ```json
 {
-  // jeton de session
   "token": "OF5R5jdJJV1rV2sstQGA",
-  // date et heure d'expiration (24h après la création du jeton)
   "expiration": "2023-07-13T14:05:46.2198296Z",
-  // l'utilisateur connecté (null pour les bots)
-  "user": {
-    "id": "jj000000",
-    "name": "Joe JIGABOO",
-    "role": {
-      "id": 0,
-      "name": "Adhérent",
-      "permissions": 0
-    },
-    "year": "...",
-    "deposit": null,
-    "isMember": true
-  },
-  // les permissions de la session
+  "user": { },
   "permissions": 0
 }
 ```
+
+* `token` est le jeton de session
+* `expiration` est la date et l'heure d'expiration (24h après la création du jeton)
+* `user` contient les informations de l'utilisateur connecté (ou `null` pour les bots)
+* `permissions` sont les permissions associées à cette session
 
 ## Processus
 
