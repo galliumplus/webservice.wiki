@@ -15,15 +15,15 @@ et le mot de passe. Il y a deux moyens de transmettre ces informations :
    <summary>Exemple en pseudocode</summary>
 
    ```
-credentials := "Basic " + base64(username + ':' + password)
+   credentials := "Basic " + base64(username + ':' + password)
 
-response := http.post(
-  "https://gallium.etiq-dijon.fr/api/login",
-  headers: {
-    "Authorization": credentials,
-    "X-API-Key": API_KEY
-  }
-)
+   response := http.post(
+     "https://gallium.etiq-dijon.fr/api/login",
+     headers: {
+       "Authorization": credentials,
+       "X-API-Key": API_KEY
+     }
+   )
    ```
    </details>
 
@@ -35,15 +35,15 @@ response := http.post(
    <summary>Exemple en pseudocode</summary>
 
    ```
-credentials := { username, password }
+   credentials := { username, password }
 
-response := http.post(
-  "https://gallium.etiq-dijon.fr/api/login",
-  body: json(credentials),
-  headers: {
-    "X-API-Key": API_KEY
-  }
-)
+   response := http.post(
+     "https://gallium.etiq-dijon.fr/api/login",
+     body: json(credentials),
+     headers: {
+       "X-API-Key": API_KEY
+     }
+   )
    ```
    </details>
 
