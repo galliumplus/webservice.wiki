@@ -52,7 +52,7 @@ et le mot de passe. Il y a deux moyens de transmettre ces informations :
 Les bots se connectent en envoyant une requête `POST /connect` sans corps, avec
 les en-têtes `X-API-Key` contenant la clé d'API du bot et `Authorization`
 contenant la clé secrète (la valeur de l'en-tête doit être structurée comme 
-`Secret XXXXXXXX-XXXXXXXXXXXX-XXXXXXXX`)
+`Secret XXXXXXXX-XXXXXXXXXXXX-XXXXXXXX`)
 
 <details>
 <summary>Exemple en pseudocode</summary>
