@@ -78,6 +78,7 @@ type Category = {
 ```
 </details>
 
+***
 
 ### Récupérer un produit spécifique
 
@@ -112,6 +113,7 @@ type Category = {
 ```
 </details>
 
+***
 
 ### Récupérer l'image d'un produit
 
@@ -127,6 +129,7 @@ type Category = {
 ***Réponse :***
   L'image du produit au format PNG, aux dimensions de 400×400 pixels.
 
+***
 
 ### Ajouter un nouveau produit
 
@@ -171,6 +174,8 @@ type Category = {
 ```
 </details>
 
+***
+
 ### Modifier un produit
 
 ***Requête :***
@@ -199,6 +204,8 @@ type Category = {
 ***Permissions nécessaires :***
   `MANAGE_PRODUCTS`
 
+***
+
 ### Ajouter/modifier l'image d'un produit
 
 ***Requête :***
@@ -214,6 +221,8 @@ type Category = {
 ***Permissions nécessaires :***
   `MANAGE_PRODUCTS`
 
+***
+
 ### Supprimer un produit
 
 ***Requête :***
@@ -225,6 +234,8 @@ type Category = {
 ***Permissions nécessaires :***
   `MANAGE_PRODUCTS`
 
+***
+
 ### Retirer l'image d'un produit
 
 ***Requête :***
@@ -235,6 +246,8 @@ type Category = {
 
 ***Permissions nécessaires :***
   `MANAGE_PRODUCTS`
+
+***
 
 ### Récupérer toutes les catégories
 
@@ -259,6 +272,8 @@ type Category = {
 ```
 </details>
 
+***
+
 ### Récupérer une catégorie spécifique
 
 ***Requête :***
@@ -282,6 +297,8 @@ type Category = {
 }
 ```
 </details>
+
+***
 
 ### Ajouter une nouvelle catégorie
 
@@ -316,6 +333,7 @@ type Category = {
 ```
 </details>
 
+***
 
 ### Modifier une catégorie
 
@@ -340,6 +358,7 @@ type Category = {
 ***Permissions nécessaires :***
   `MANAGE_CATEGORIES`
 
+***
 
 ### Supprimer une catégorie
 
