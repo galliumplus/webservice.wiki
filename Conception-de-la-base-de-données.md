@@ -1,1 +1,0 @@
-![](https://github.com/galliumplus/webapi/blob/21453efbb7af61d25169da73499676ed4e0032db/.docs/galliumplus-erd.svg)

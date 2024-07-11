@@ -28,10 +28,10 @@ flowchart LR
 
 ## Liste des permissions
 
-Une permission A héritant une autre permission B signifie que si la permissions
+Une permission A héritant d'une autre permission B signifie que si la permission
 A est donnée, la permission B l'est aussi implicitement.
 
-Une permissions composée est donnée quand toutes les permissions dont elle est
+Une permission composée est donnée quand toutes les permissions dont elle est
 composée sont données.
 
 + `SEE_PRODUCTS_AND_CATEGORIES` :

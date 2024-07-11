@@ -2,6 +2,9 @@
 
 ### Produit
 
+| *ATTENTION :  Toute l'API des produits est dépréciée en faveur des nouvelles API d'articles et de tarification. Elle existe seulement pour la compatibilité avec l'application de bureau Gallium V2.* |
+| ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+
 Un produit est un des différents produits vendus par l'ETIQ (boissons, snacks,
 produits dérivés...).
 
@@ -47,13 +50,13 @@ type Category = {
 
 ## Requêtes
 
-|*NOTE : Toutes les requêtes suivantes nécéssitent d'être authentifié.*|
-|----------------------------------------------------------------------|
+| *NOTE : Toutes les requêtes suivantes nécessitent d'être authentifié.* |
+| ---------------------------------------------------------------------- |
 
-### Récupérer tous les produits
+### Récupérer tous les produits *(déprécié)*
 
 ***Requête :***
- `GET /products`
+  `GET /products`
 
 ***Permissions nécessaires :***
   `SEE_PRODUCTS_AND_CATEGORIES`
@@ -80,7 +83,7 @@ type Category = {
 
 ***
 
-### Récupérer un produit spécifique
+### Récupérer un produit spécifique *(déprécié)*
 
 ***Requête :***
   `GET /products/{id}`
@@ -115,7 +118,7 @@ type Category = {
 
 ***
 
-### Récupérer l'image d'un produit
+### Récupérer l'image d'un produit *(déprécié)*
 
 ***Requête :***
   `GET /products/{id}/image`
@@ -131,7 +134,7 @@ type Category = {
 
 ***
 
-### Ajouter un nouveau produit
+### Ajouter un nouveau produit *(déprécié)*
 
 ***Requête :***
   `POST /products`
@@ -176,7 +179,7 @@ type Category = {
 
 ***
 
-### Modifier un produit
+### Modifier un produit *(déprécié)*
 
 ***Requête :***
   `PUT /products/{id}`
@@ -206,7 +209,7 @@ type Category = {
 
 ***
 
-### Ajouter/modifier l'image d'un produit
+### Ajouter/modifier l'image d'un produit *(déprécié)*
 
 ***Requête :***
   `PUT /products/{id}/image`
@@ -223,7 +226,7 @@ type Category = {
 
 ***
 
-### Supprimer un produit
+### Supprimer un produit *(déprécié)*
 
 ***Requête :***
   `DELETE /products/{id}`
@@ -236,7 +239,7 @@ type Category = {
 
 ***
 
-### Retirer l'image d'un produit
+### Retirer l'image d'un produit *(déprécié)*
 
 ***Requête :***
   `DELETE /products/{id}/image`
