@@ -12,7 +12,7 @@ Lorsqu'un utilisateur se connecte, il est redirigé vers l'URL de connexion de v
 
 Le jeton en question est un [*JWT*](https://jwt.io) qui contiendra les informations suivantes :
 
-```json
+```js
 {
 /*** informations importantes ***/
   "exp": 1516240222, // horodatage d'expiration du jeton
