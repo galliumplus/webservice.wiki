@@ -30,4 +30,4 @@ Votre serveur doit alors vérifier ce jeton avec son code secret généré depui
 
 # Utilisation de l'API Gallium+
 
-En plus d'authentifier ses utilisateurs, une Application SSO peut utiliser l'API galliumplus de la même manière qu'un bot (voir [Authentification](Authentification#Pour-les-bots)). Il est recommandé de partager la session, étant donné que l'ouverture peut être lente.
+En plus d'authentifier ses utilisateurs, une Application SSO peut utiliser l'API Gallium+ de la même manière qu'un bot (voir [Authentification](Authentification#Pour-les-bots)). Il est recommandé de partager la session, étant donné que l'ouverture peut être lente.
