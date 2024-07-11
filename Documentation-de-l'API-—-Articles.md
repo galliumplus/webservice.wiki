@@ -46,28 +46,27 @@ type ItemSellingPrice = {
 ***Réponse :***
   Une liste des produits vendus par catégorie.
 
-```json
-[
-  {
-	"label": "Boissons",
-	"items": [
-	  {
-		"code": "A0056",
-		"label": "Coca-Cola 33cL", 
-		"stock": 34,
-		"primaryPrice": 0.8, // 0,80€
-		"secondaryPrice": 1, // 1,00€
-		"prices": [
-		  { "pricingId": 2, "price": 1 },
-		  { "pricingId": 3, "price": 0.8 },
-		],
-	  }
-	]
-  }
-}
-```
-
 <details>
 <summary>Exemple de réponse</summary>
 
+```js
+[
+  {
+    "label": "Boissons",
+    "items": [
+      {
+        "code": "A0056",
+        "label": "Coca-Cola 33cL", 
+        "stock": 34,
+        "primaryPrice": 0.8, // 0,80€
+        "secondaryPrice": 1, // 1,00€
+        "prices": [
+          { "pricingId": 2, "price": 1 },
+          { "pricingId": 3, "price": 0.8 },
+        ],
+      }
+    ]
+  }
+]
+```
 </details>
