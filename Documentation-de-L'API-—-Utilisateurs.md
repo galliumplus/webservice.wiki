@@ -123,7 +123,7 @@ type Role = {
 ***Nécessite d'être authentifié***
 
 ***Réponse :***
-  Un utilisateur détaillé.:
+  Un utilisateur détaillé.
 <details>
 <summary>Exemple de réponse</summary>
 
@@ -230,59 +230,29 @@ type Role = {
 
 ***
 
-### Ajouter/modifier l'image d'un produit
+### Supprimer un utilisateur
 
 ***Requête :***
-  `PUT /products/{id}/image`
+  `DELETE /users/{id}`
 
 ***Paramètres :***
-+ `id` — l'identifiant du produit.
-
-***Corps :***
-  Une image, au format PNG, JPEG, WEBP ou BMP. Elle sera automatiquement
-  convertie au format PNG et redimensionnée en 400×400 pixels.
++ `id` — l'identifiant de l'utilisateur.
 
 ***Permissions nécessaires :***
-  `MANAGE_PRODUCTS`
+  `MANAGE_USERS`
 
 ***
 
-### Supprimer un produit
+### Récupérer tous les rôles
 
 ***Requête :***
-  `DELETE /products/{id}`
-
-***Paramètres :***
-+ `id` — l'identifiant du produit.
+  `GET /roles
 
 ***Permissions nécessaires :***
-  `MANAGE_PRODUCTS`
-
-***
-
-### Retirer l'image d'un produit
-
-***Requête :***
-  `DELETE /products/{id}/image`
-
-***Paramètres :***
-+ `id` — l'identifiant du produit.
-
-***Permissions nécessaires :***
-  `MANAGE_PRODUCTS`
-
-***
-
-### Récupérer toutes les catégories
-
-***Requête :***
-  `GET /categories`
-
-***Permissions nécessaires :***
-  `SEE_PRODUCTS_AND_CATEGORIES`
+  `SEE_USERS_AND_ROLES`
 
 ***Réponse :***
-  Une liste de catégories.
+  Une liste de rôles.
 <details>
 <summary>Exemple de réponse</summary>
 
