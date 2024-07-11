@@ -35,7 +35,7 @@ type ItemSellingPrice = {
 
 ### Récupérer tous les articles vendus
 
-***⚠️ API instable :*** cette API n'est pas testée.
+**⚠️ API instable :** cette API n'est pas testée.
 
 ***Requête :***
   `GET /items-sold`
