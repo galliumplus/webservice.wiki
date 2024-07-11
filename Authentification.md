@@ -78,7 +78,7 @@ l'application avec un JWT contenant ses informations en paramètre de la requêt
 (par exemple `https://ma-super-appli.fr/login?token=[JWT]`). L'application peut
 alors vérifier l'authenticité des données avec sa clé secrète et procéder.
 
-Pour plus de détails, reportez-vous à la [section dédiée](Same-Sign-On)
+Pour plus de détails, voir la [page dédiée au Same Sign-On](Same-Sign-On).
 
 ### Une fois connecté
 
@@ -87,10 +87,12 @@ valide), elle peut utiliser ce dernier pour authentifier ses requêtes sans
 renvoyer d'identifiants et sa clé d'API à chaque fois. Le jeton doit être passé
 dans l'en-tête `Authorization` avec le schéma `Bearer`.
 
-Une session se termine dans trois conditions :
+Une session obtenue par `/login` se termine dans trois conditions :
 * Quand l'utilisateur se déconnecte explicitement;
 * Quand aucune requête n'a été effectuée depuis 20 minutes;
 * Ou quand la session a été ouverte il y a plus de 24h.
+
+Une session obtenue par `/connect` se termine toujours 72h après ouverture. 
 
 ## Réponse à une demande de connexion
 
@@ -106,7 +108,7 @@ Voici la réponse à une requête de connexion (`/login` ou `/connect`) :
 ```
 
 * `token` est le jeton de session
-* `expiration` est la date et l'heure d'expiration (24h après la création du jeton)
+* `expiration` est la date et l'heure d'expiration
 * `user` contient les informations de l'utilisateur connecté (ou `null` pour les bots)
 * `permissions` sont les permissions associées à cette session
 
