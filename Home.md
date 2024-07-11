@@ -14,7 +14,7 @@ un service web pour la persistance des données: *l'API web Gallium+*.
 
 * [Authentification](Authentification)
 * [Permissions](Permissions)
-* [Same Sign-On](Same-Sign%u2010On)
+* [Same Sign-On](Same-Sign‐On)
 * Documentation de l'API : 
     * [~Gestion des stocks~ (déprécié)](Documentation-de-l'API-—-Stocks.md)
 
