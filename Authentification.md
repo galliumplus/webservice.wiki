@@ -78,6 +78,8 @@ l'application avec un JWT contenant ses informations en paramètre de la requêt
 (par exemple `https://ma-super-appli.fr/login?token=[JWT]`). L'application peut
 alors vérifier l'authenticité des données avec sa clé secrète et procéder.
 
+Pour plus de détails, reportez-vous à la [section dédiée](Same-Sign-On)
+
 ### Une fois connecté
 
 Une fois l'application connectée (c-à-d, en posession d'un jeton de session
