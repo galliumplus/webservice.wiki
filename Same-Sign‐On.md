@@ -16,8 +16,22 @@ Le jeton en question est un [*JWT*](https://jwt.io/introduction) qui contiendra 
 {
 /*** informations importantes ***/
   "exp": 1516240222, // horodatage d'expiration du jeton
-  "galliumplus.sso.userId": "ab123456", // l'identifiant utilisateur
-  "galliumplus.sso.immutableUserId": 134, // l'identifiant immmuable
+  "g-user": "ab123456", // l'identifiant utilisateur
+  "g-iuid": 134, // l'identifiant immmuable
+
+/*** informations fournies avec la portée Identité ***/
+  "g-fname": "Bob", // prénom de l'utilisateur
+  "g-lname": "Bolman", // nom de famille
+
+/*** informations fournies avec la portée E-mail ***/
+  "g-email": "bob.bolman@mail.fr", // adresse mail de l'utilisateur
+
+/*** informations fournies avec la portée Rôle ***/
+  "g-role": 1, // code du rôle de l'utilisateur
+  "g-perms": 0, // permissions de l'utilisateur
+
+/*** informations fournies avec la portée Gallium ***/
+  "g-token": "ah7JK3Sr401cVBn3RgQF", // jeton d'accès à l'API Gallium
 
 /*** autres informations ***/
   "iat": 1516239022, // horodatage de création du jeton
