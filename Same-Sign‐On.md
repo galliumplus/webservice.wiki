@@ -1,4 +1,4 @@
-# Redirection vers la page de connexion
+## Redirection vers la page de connexion
 
 Pour inviter l'utilisateur à se connecter, il doit être redirigé vers une URL composée comme ceci :
 ```
@@ -6,7 +6,7 @@ https://<DOMAINE>/login?service=<VOTRE CLE API>
 ```
 Le domaine à utiliser (au 11/07/2024) est `gallium.etiq-dijon.fr`.
 
-# Récupération des informations de connexion
+## Récupération des informations de connexion
 
 Lorsqu'un utilisateur se connecte, il est redirigé vers l'URL de connexion de votre site (qui doit être paramétrée dans Gallium) avec un paramètre `token` dans l'URL qui contiendra les informations. Votre site doit donc accepter les requêtes `GET` sur cette URL et capturer le jeton.
 
@@ -42,6 +42,22 @@ Le jeton en question est un [*JWT*](https://jwt.io/introduction) qui contiendra 
 
 Votre serveur doit alors vérifier ce jeton avec son code secret généré depuis Gallium.
 
-# Utilisation de l'API Gallium+
+## Portée du Same Sign-On
 
-En plus d'authentifier ses utilisateurs, une Application SSO peut utiliser l'API Gallium+ de la même manière qu'un bot (voir [Authentification](Authentification#Pour-les-bots)). Il est recommandé de partager la session, étant donné que l'ouverture peut être lente.
+La *portée* du Same Sign-On définit le niveau d'accès aux données de l'utilisateur.
+
+- L'identifiant immuable et l'identifiant utilisateur sont toujours disponibles
+- La portée *Identité* donne accès au nom et prénom de l'utilisateur
+- La portée *Email* donne accès à l'adresse mail de l'utilisateur
+- La portée *Rôle* donne accès au rôle et aux permissions de l'utilisateur
+- La portée *Gallium* fournit un accès direct à l'API pour l'utilisateur connecté. **Une application avec cette portée a donc accès à toutes les informations ci-dessus en passant par l'API Gallium**.
+
+## Utilisation avec l'API Gallium+
+
+### En mode direct
+
+Si votre application possède la portée Gallium, un jeton d'API est délivré avec le JWT. Ce jeton peut être utilisé de la même manière qu'un jeton obtenu par une connexion directe (voir [Authentification](Authentification#avec-un-nom-dutilisateur-et-un-mot-de-passe)).
+
+### En mode applicatif
+
+En plus d'authentifier ses utilisateurs, une Application SSO peut utiliser l'API Gallium+ de la même manière qu'un bot (voir [Authentification](Authentification#Pour-les-bots)). Il est recommandé de partager une seule session gallium pour tous les utilisateurs, étant donné que l'ouverture peut être lente.
