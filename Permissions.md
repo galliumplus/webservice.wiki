@@ -70,3 +70,6 @@ composée sont données.
 + `SELL` :
   Faire des ventes.
   Composée de `MANAGE_PRODUCTS` et `MANAGE_DEPOSITS`.
+  
++ `MANAGE_CLIENTS` :
+  Gestion des applications (visualisation, création, modification et suppression).
