@@ -35,7 +35,7 @@ Le jeton en question est un [*JWT*](https://jwt.io/introduction) qui contiendra 
 
 /*** autres informations ***/
   "iat": 1516239022, // horodatage de création du jeton
-  "iss": "gallium-1.0.2.2311211511-beta-release@api.gallium.etiq-dijon.fr", // identification du serveur qui a généré le jeton
+  "iss": "gallium-1.0.2-r@api.gallium.etiq-dijon.fr", // identification du serveur qui a généré le jeton
   "sub": "134", // l'identifiant immuable sous forme de texte respectant la norme JWT
 }
 ```
