@@ -68,7 +68,7 @@ response := http.post(
 ```
 </details>
 
-### Pour les application utilisant le service de Same Sing-On
+### Pour les application utilisant le service de Same Sign-On
 
 Une application qui ne se connecte pas directement à l'API va renvoyer
 l'utilisateur sur la page de connexion de Gallium+ avec sa clé d'API (l'URL doit
@@ -90,9 +90,11 @@ dans l'en-tête `Authorization` avec le schéma `Bearer`.
 Une session obtenue par `/login` se termine dans trois conditions :
 * Quand l'utilisateur se déconnecte explicitement;
 * Quand aucune requête n'a été effectuée depuis 20 minutes;
-* Ou quand la session a été ouverte il y a plus de 24h.
+* Ou quand la session a été ouverte depuis plus de 12h.
 
-Une session obtenue par `/connect` se termine toujours 72h après ouverture. 
+Une session obtenue par `/connect` se termine dans deux conditions :
+* Quand l'utilisateur se déconnecte explicitement;
+* Ou 72h après ouverture. 
 
 ## Réponse à une demande de connexion
 
@@ -114,7 +116,7 @@ Voici la réponse à une requête de connexion (`/login` ou `/connect`) :
 
 ## Processus
 
-### Pour Les applications simples
+### Pour les clients directs
 
 * L'application se connecte à l'API avec nom d'utilisateur et mot de passe (2).
 * Si tout est correct, elle reçoit un jeton de session (3).
