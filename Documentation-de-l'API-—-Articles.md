@@ -47,8 +47,8 @@ type Category = {
 
 ### Récupérer tous les articles vendus
 
-> [!WARNING] API instable
-> Cette requête sera amenée à évoluer et n'est pas testée.
+> [!WARNING]
+> **API instable** : Cette requête sera amenée à évoluer et n'est pas testée.
 
 ***Requête :***
   `GET /items-sold`
