@@ -2,7 +2,7 @@
 
 ### Produit
 
-> [!WARNING] Attention
+> [!WARNING]
 > Toute l'API des produits est dépréciée en faveur des nouvelles API d'articles et de tarification. Elle existe seulement pour la compatibilité avec l'application de bureau Gallium V2.
 
 Un produit est un des différents produits vendus par l'ETIQ (boissons, snacks,
