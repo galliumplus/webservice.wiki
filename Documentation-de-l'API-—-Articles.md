@@ -28,20 +28,33 @@ type ItemSellingPrice = {
 }
 ```
 
+### Catégorie/Groupe
+
+Les catégories et les groupes servent à regrouper certains articles entre eux.
+
+Format :
+```ts
+type Category = {
+  "id": int,
+  "name": string,
+}
+```
+
 ## Requêtes
 
-| *NOTE : Toutes les requêtes suivantes nécessitent d'être authentifié.* |
-| ---------------------------------------------------------------------- |
+> [!NOTE]
+> Toutes les requêtes suivantes nécessitent d'être [authentifié](Authentification).
 
 ### Récupérer tous les articles vendus
 
-**⚠️ API instable :** cette API n'est pas testée.
+> [!WARNING] API instable
+> Cette requête sera amenée à évoluer et n'est pas testée.
 
 ***Requête :***
   `GET /items-sold`
 
 ***Permissions nécessaires :***
-  `SEE_PRODUCTS_AND_CATEGORIES`
+  `SeeProductsAndCategories`
 
 ***Réponse :***
   Une liste des produits vendus par catégorie.
@@ -70,3 +83,124 @@ type ItemSellingPrice = {
 ]
 ```
 </details>
+
+***
+
+### Récupérer toutes les catégories
+
+***Requête :***
+  `GET /categories`
+
+***Permissions nécessaires :***
+  `SeeProductsAndCategories`
+
+***Réponse :***
+  Une liste de catégories.
+<details>
+<summary>Exemple de réponse</summary>
+
+```json
+[
+  {
+    "id": 1,
+    "name": "Snacks"
+  }
+]
+```
+</details>
+
+***
+
+### Récupérer une catégorie spécifique
+
+***Requête :***
+  `GET /categories/{id}`
+
+***Paramètres :***
++ `id` — l'identifiant de la catégorie.
+
+***Permissions nécessaires :***
+  `SeeProductsAndCategories`
+
+***Réponse :***
+  Une catégorie.
+<details>
+<summary>Exemple de réponse</summary>
+
+```json
+{
+  "id": 1,
+  "name": "Snacks"
+}
+```
+</details>
+
+***
+
+### Ajouter une nouvelle catégorie
+
+***Requête :***
+  `POST /categories`
+
+***Corps :***
+  Une catégorie.
+<details>
+<summary>Exemple de requête</summary>
+
+```json
+{
+  "name": "Boissons",
+}
+```
+</details>
+
+***Permissions nécessaires :***
+  `ManageCategories`
+
+***Réponse :***
+  La catégorie nouvellement créée.
+<details>
+<summary>Exemple de réponse</summary>
+
+```json
+{
+  "id": 2,
+  "name": "Boissons",
+}
+```
+</details>
+
+***
+
+### Modifier une catégorie
+
+***Requête :***
+  `PUT /categories/{id}`
+
+***Paramètres :***
++ `id` — l'identifiant de la catégorie.
+
+***Corps :***
+  Une catégorie.
+<details>
+<summary>Exemple de requête</summary>
+
+```json
+{
+  "name": "Boissons",
+}
+```
+</details>
+
+***Permissions nécessaires :***
+  `ManageCategories`
+
+***
+
+### Supprimer une catégorie
+
+***Requête :***
+  `DELETE /categories/{id}`
+
+***Paramètres :***
++ `id` — l'identifiant de la catégorie.

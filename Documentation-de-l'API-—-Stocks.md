@@ -2,8 +2,8 @@
 
 ### Produit
 
-| *ATTENTION :  Toute l'API des produits est dépréciée en faveur des nouvelles API d'articles et de tarification. Elle existe seulement pour la compatibilité avec l'application de bureau Gallium V2.* |
-| ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+> [!WARNING] Attention
+> Toute l'API des produits est dépréciée en faveur des nouvelles API d'articles et de tarification. Elle existe seulement pour la compatibilité avec l'application de bureau Gallium V2.
 
 Un produit est un des différents produits vendus par l'ETIQ (boissons, snacks,
 produits dérivés...).
@@ -35,23 +35,10 @@ type ProductDetails = {
 }
 ```
 
-### Catégorie
-
-Une catégorie va regrouper certains produits entre eux. Un produit ne peut pas
-appartenir à plusieurs catégories en même temps.
-
-Format :
-```ts
-type Category = {
-  "id": int,
-  "name": string,
-}
-```
-
 ## Requêtes
 
-| *NOTE : Toutes les requêtes suivantes nécessitent d'être authentifié.* |
-| ---------------------------------------------------------------------- |
+> [!NOTE]
+> Toutes les requêtes suivantes nécessitent d'être [authentifié](Authentification).
 
 ### Récupérer tous les produits *(déprécié)*
 
@@ -249,124 +236,3 @@ type Category = {
 
 ***Permissions nécessaires :***
   `MANAGE_PRODUCTS`
-
-***
-
-### Récupérer toutes les catégories
-
-***Requête :***
-  `GET /categories`
-
-***Permissions nécessaires :***
-  `SEE_PRODUCTS_AND_CATEGORIES`
-
-***Réponse :***
-  Une liste de catégories.
-<details>
-<summary>Exemple de réponse</summary>
-
-```json
-[
-  {
-    "id": 1,
-    "name": "Snacks"
-  }
-]
-```
-</details>
-
-***
-
-### Récupérer une catégorie spécifique
-
-***Requête :***
-  `GET /categories/{id}`
-
-***Paramètres :***
-+ `id` — l'identifiant de la catégorie.
-
-***Permissions nécessaires :***
-  `SEE_PRODUCTS_AND_CATEGORIES`
-
-***Réponse :***
-  Une catégorie.
-<details>
-<summary>Exemple de réponse</summary>
-
-```json
-{
-  "id": 1,
-  "name": "Snacks"
-}
-```
-</details>
-
-***
-
-### Ajouter une nouvelle catégorie
-
-***Requête :***
-  `POST /categories`
-
-***Corps :***
-  Une catégorie.
-<details>
-<summary>Exemple de requête</summary>
-
-```json
-{
-  "name": "Boissons",
-}
-```
-</details>
-
-***Permissions nécessaires :***
-  `MANAGE_CATEGORIES`
-
-***Réponse :***
-  La catégorie nouvellement créée.
-<details>
-<summary>Exemple de réponse</summary>
-
-```json
-{
-  "id": 2,
-  "name": "Boissons",
-}
-```
-</details>
-
-***
-
-### Modifier une catégorie
-
-***Requête :***
-  `PUT /categories/{id}`
-
-***Paramètres :***
-+ `id` — l'identifiant de la catégorie.
-
-***Corps :***
-  Une catégorie.
-<details>
-<summary>Exemple de requête</summary>
-
-```json
-{
-  "name": "Boissons",
-}
-```
-</details>
-
-***Permissions nécessaires :***
-  `MANAGE_CATEGORIES`
-
-***
-
-### Supprimer une catégorie
-
-***Requête :***
-  `DELETE /categories/{id}`
-
-***Paramètres :***
-+ `id` — l'identifiant de la catégorie.

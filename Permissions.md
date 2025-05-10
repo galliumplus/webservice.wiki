@@ -2,28 +2,28 @@
 
 Les permissions sont attribuées pour chaque session en fonction du rôle de
 l'utilisateur et de l'application depuis laquelle il se connecte. Les
-applications vont « filtrer » les permissions données par les rôles.
+applications peuvent limiter et/ou augmenter les permissions données par les rôles.
 
 ```mermaid
 flowchart LR
     A[Utilisateur] --> B[Rôle]
-    B --> C[Permissions]
-    D[Application] ---> E[Permissions accordées]
-    D ---> G[Permissions refusées]
+    B --> C([Permissions])
+    D[Application] ---> E([Permissions accordées])
+    D ---> G([Permissions autorisées])
     C --> F{Ajoute}
     E --> F
-    F --> H{Retire}
+    F --> H{Filtre}
     G --> H
-    H --> I[Permissions de session]
+    H --> I([Permissions de session])
 ```
 
-Les bots étant des applications et non des utlisateurs, leurs permissions sont
+Les bots étant des applications et non des utilisateurs, leurs permissions sont
 déterminées uniquement à partir des permissions d'application. 
 
 ```mermaid
 flowchart LR
-    A["Bot (application)"] --> B[Permissions accordées]
-    B --> C[Permissions de session]
+    A["Bot (application)"] --> B([Permissions accordées])
+    B --> C([Permissions de session])
 ```
 
 ## Liste des permissions
@@ -31,45 +31,45 @@ flowchart LR
 Une permission A héritant d'une autre permission B signifie que si la permission
 A est donnée, la permission B l'est aussi implicitement.
 
-Une permission composée est donnée quand toutes les permissions dont elle est
-composée sont données.
-
-+ `SEE_PRODUCTS_AND_CATEGORIES` :
++ `SeeProductsAndCategories` :
   Accès en lecture aux produits et catégories.
 
-+ `MANAGE_PRODUCTS` :
++ `ManageProducts` :
   Gestion des produits (accès à tous, création, modification et suppression).
-  Hérite de `SEE_PRODUCTS_AND_CATEGORIES`.
+  Hérite de `SeeProductsAndCategories`.
 
-+ `MANAGE_CATEGORIES` :
++ `ManageCategories` :
   Gestion des catégories (accès, création, modification et suppression).
-  Hérite de `SEE_PRODUCTS_AND_CATEGORIES`.
+  Hérite de `SeeProductsAndCategories`.
 
-+ `SEE_ALL_USERS_AND_ROLES` :
++ `SeeAllUsersAndRoles` :
   Accès en lecture à tous les comptes et rôles.
 
-+ `MANAGE_DEPOSITS`
++ `ManageDeposits`
   Gestion des acomptes (ajout et retrait).
-  Hérite de `SEE_ALL_USERS_AND_ROLES`.
+  Hérite de `SeeAllUsersAndRoles`.
 
-+ `MANAGE_USERS` :
++ `ManageUsers` :
   Gestion des utilisateurs (création, modification et suppression de compte).
-  Hérite de `MANAGE_DEPOSITS`.
+  Hérite de `ManageDeposits`.
 
-+ `MANAGE_ROLES` :
++ `ManageRoles` :
   Gestion des rôles (création, modification et suppression).
-  Hérite de `SEE_ALL_USERS_AND_ROLES`
+  Hérite de `SeeAllUsersAndRoles`
 
-+ `READ_LOGS` :
++ `ReadLogs` :
   Accès aux logs.
 
-+ `RESET_MEMBERSHIPS` :
++ `ResetMemberships` :
   Permission de révoquer toutes les adhésions.
-  Hérite de `MANAGE_USERS`
-
-+ `SELL` :
-  Faire des ventes.
-  Composée de `MANAGE_PRODUCTS` et `MANAGE_DEPOSITS`.
+  Hérite de `ManageUsers`
   
-+ `MANAGE_CLIENTS` :
++ `ManageClients` :
   Gestion des applications (visualisation, création, modification et suppression).
+
++ `UseDeveloperTools` :
+  Permets d'utiliser les différents outils de développement associés à Gallium.
+  
++ `ManagePrices` :
+  Gestion des tarifs article (accès à tous, création, modification et suppression).
+  Hérite de `SeeProductsAndCategories`.

@@ -29,17 +29,17 @@ et le mot de passe. Il y a deux moyens de transmettre ces informations :
 
 2) En envoyant le nom d'utilisateur et le mot de passe dans le corps de la
    requête. L'objet envoyé doit contenir deux champs, `username` et `password`,
-   et toujours être accompagé de l'en-tête `X-API-Key`.
+   et toujours être accompagné de l'en-tête `X-API-Key`.
 
    <details>
    <summary>Exemple en pseudocode</summary>
 
    ```
-   credentials := { username, password }
+   credentials := json({ username, password })
 
    response := http.post(
      "https://gallium.etiq-dijon.fr/api/login",
-     body: json(credentials),
+     body: credentials,
      headers: {
        "X-API-Key": API_KEY
      }
@@ -47,11 +47,10 @@ et le mot de passe. Il y a deux moyens de transmettre ces informations :
    ```
    </details>
 
-### Pour les bots
+### Pour les applications et les bots
 
-Les bots se connectent en envoyant une requête `POST /connect` sans corps, avec
-les en-têtes `X-API-Key` contenant la clé d'API du bot et `Authorization`
-contenant la clé secrète (la valeur de l'en-tête doit être structurée comme 
+Les applications se connectent en envoyant une requête `POST /connect` sans corps, avec les en-têtes `X-API-Key` contenant la clé d'API de l'application et `Authorization`
+contenant sa clé secrète (la valeur de l'en-tête doit être structurée comme 
 `Secret XXXXXXXX-XXXXXXXXXXXX-XXXXXXXX`)
 
 <details>
