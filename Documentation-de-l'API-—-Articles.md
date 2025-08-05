@@ -9,22 +9,20 @@ Format :
 type ItemsSoldList = ItemSoldCategory[]
 
 type ItemSoldCategory = {
-	"label": string, // libellé de la catégorie
+	"name": string, // nom de la catégorie
 	"items": ItemSold[], // articles de la catégorie 
 }
 
 type ItemSold = {
-  "code": string, // code de vente
-  "label": string, // désignation 
-  "stock": number, // stock actuel (nombre entier positif)
-  "primaryPrice": number, // tarif principal en euros
-  "secondaryPrice"?: number, // optionnel, tarif secondaire en euros
-  "prices": ItemSellingPrice[], // liste des tarifs
-}
-
-type ItemSellingPrice = {
-  "pricingId": number, // code de tarification
-  "price": number, // tarif correspondant en euros
+  "id": number, // identifiant de l'article
+  "name": string, // désignation
+  "memberPrice": number, // tarif adhérent en euros
+  "nonMemberPrice": number | null, // tarif non-adhérent en euros
+      // null => exclusivité adhérents
+  "isAvailable": boolean, // indique si l'article peut être vendu
+  "availableStock": number | null, // qté restante disponible
+      // nombre entier positif, null => pas de stock défini
+  "isBundle": boolean, // indique si l'article est une formule
 }
 ```
 
